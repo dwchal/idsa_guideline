@@ -1,6 +1,6 @@
 # IDSA Practice Guidelines Report
 
-_Last updated: 2026-11-28 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
+_Last updated: 2026-11-29 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
 
 ---
 
@@ -8,7 +8,7 @@ _Last updated: 2026-11-28 11:04 UTC — auto-generated daily by [scraper.py](scr
 
 **Total guidelines tracked:** 114  
 **Total PDFs downloaded:** 218  
-**Previous run:** 2026-11-27T11:04:12.757016+00:00  
+**Previous run:** 2026-11-28T11:04:14.366894+00:00  
 
 ### Guidelines Published per Year
 
@@ -108,7 +108,7 @@ _No changes since last run._
 | COVID-19 Guideline Part 2: Infection Prevention | 2021 | Current | [DOI](https://doi.org/10.1093/cid/ciab953) | — | 2 |
 | Clostridioides difficile 2021 Focused Update | 2021 | Current | [DOI](https://doi.org/10.1093/cid/ciab549) | [PDF](https://academic.oup.com/cid/article-pdf/73/5/e1029/40326165/ciab549.pdf) | — |
 | Surviving Sepsis Campaign Adult Guidelines 2021 | 2021 | Archived, Endorsed | [DOI](https://doi.org/10.1007/s00134-021-06506-y) | [PDF](https://link.springer.com/content/pdf/10.1007/s00134-021-06506-y.pdf) | 1 |
-| Suspected Sepsis Report | 2021 | Endorsed | [DOI](https://doi.org/10.1016/j.annemergmed.2021.02.006) | [PDF](http://www.annemergmed.com/article/S0196064421001177/pdf) | — |
+| Suspected Sepsis Report | 2021 | Endorsed | [DOI](https://doi.org/10.1016/j.annemergmed.2021.02.006) | [PDF](https://www.annemergmed.com/article/S0196064421001177/pdf) | — |
 | Babesiosis | 2020 | Current | [DOI](https://doi.org/10.1093/cid/ciab275) | [PDF](https://academic.oup.com/cid/article-pdf/73/1/172/38846991/ciab275.pdf) | — |
 | Healthcare Personnel Living with Hepatitis B, Hepatitis C, or Human Immunodeficiency Virus | 2020 | Endorsed | — | — | — |
 | Lyme Disease | 2020 | Current | [DOI](https://doi.org/10.1093/cid/ciaa1215) | [PDF](https://academic.oup.com/cid/article-pdf/72/1/e1/39075868/ciaa1215.pdf) | 1 |
