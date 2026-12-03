@@ -1,6 +1,6 @@
 # IDSA Practice Guidelines Report
 
-_Last updated: 2026-12-02 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
+_Last updated: 2026-12-03 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
 
 ---
 
@@ -8,7 +8,7 @@ _Last updated: 2026-12-02 11:04 UTC — auto-generated daily by [scraper.py](scr
 
 **Total guidelines tracked:** 114  
 **Total PDFs downloaded:** 218  
-**Previous run:** 2026-12-01T11:04:15.868502+00:00  
+**Previous run:** 2026-12-02T11:04:14.866756+00:00  
 
 ### Guidelines Published per Year
 
