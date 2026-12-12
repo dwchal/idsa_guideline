@@ -1,14 +1,14 @@
 # IDSA Practice Guidelines Report
 
-_Last updated: 2026-12-11 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
+_Last updated: 2026-12-12 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
 
 ---
 
 ## Summary Statistics
 
 **Total guidelines tracked:** 114  
-**Total PDFs downloaded:** 218  
-**Previous run:** 2026-12-10T11:04:16.586298+00:00  
+**Total PDFs downloaded:** 219  
+**Previous run:** 2026-12-11T11:04:13.937625+00:00  
 
 ### Guidelines Published per Year
 
@@ -51,7 +51,8 @@ _Last updated: 2026-12-11 11:04 UTC — auto-generated daily by [scraper.py](scr
 
 ## Recent Changes
 
-_No changes since last run._
+### Updated (new PDFs downloaded)
+- **Coccidioidomycosis** — 1 new PDF(s)
 
 
 **Open-access full text available:** 75 of 114  
@@ -134,14 +135,14 @@ _No changes since last run._
 | Healthcare-Associated Ventriculitis and Meningitis | 2017 | Current | [DOI](https://doi.org/10.1093/cid/ciw861) | [PDF](https://academic.oup.com/cid/article-pdf/64/6/e34/29172643/ciw861.pdf) | 2 |
 | Infectious Diarrhea | 2017 | Current | [DOI](https://doi.org/10.1093/cid/cix669) | [PDF](https://academic.oup.com/cid/article-pdf/65/12/e45/24267059/cix669.pdf) | — |
 | Outbreak Response Training Program | 2017 | Endorsed | [DOI](https://doi.org/10.1017/ice.2017.212) | [PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8C035426B3C86E075BBB0AFFAE42F0AC/S0899823X17002124a.pdf/div-class-title-outbreak-response-and-incident-management-shea-guidance-and-resources-for-healthcare-epidemiologists-in-united-states-acute-care-hospitals-div.pdf) | 1 |
-| Aspergillosis | 2016 | Current, In Development | [DOI](https://doi.org/10.1093/cid/ciw326) | [PDF](https://escholarship.org/content/qt66q4f120/qt66q4f120.pdf) | — |
-| Coccidioidomycosis | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw360) | [PDF](https://academic.oup.com/cid/article-pdf/63/6/e112/13132812/ciw360.pdf) | — |
+| Aspergillosis | 2016 | Current, In Development | [DOI](https://doi.org/10.1093/cid/ciw326) | [PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4967602/pdf/ciw326.pdf) | — |
+| Coccidioidomycosis | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw360) | [PDF](https://academic.oup.com/cid/article-pdf/63/6/e112/13132812/ciw360.pdf) | 1 |
 | Diagnosis of Tuberculosis in Adults and Children | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw694) | [PDF](https://academic.oup.com/cid/article-pdf/64/2/e1/13803345/ciw694.pdf) | — |
 | Hospital-Acquired and Ventilator-Associated Pneumonia | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw353) | [PDF](https://academic.oup.com/cid/article-pdf/63/5/e61/28679213/ciw353.pdf) | — |
 | Implementing an ASP | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw118) | — | 1 |
 | Leishmaniasis | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw670) | [PDF](https://academic.oup.com/cid/article-pdf/63/12/e202/21383118/ciw670.pdf) | — |
 | Treatment of Drug-Susceptible TB | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw376) | [PDF](https://iris.uniss.it/bitstream/11388/174490/2/Nahid.pdf) | 1 |
-| Candidiasis | 2015 | Current | [DOI](https://doi.org/10.1093/cid/civ933) | — | — |
+| Candidiasis | 2015 | Current | [DOI](https://doi.org/10.1093/cid/civ933) | [PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/pdf/civ933.pdf) | — |
 | Endocarditis Management | 2015 | Endorsed | — | — | — |
 | Vertebral Osteomyelitis | 2015 | Current | [DOI](https://doi.org/10.1093/cid/civ482) | [PDF](https://scholarworks.aub.edu.lb/bitstreams/9fc488c6-5416-46c1-9514-5ee9b6b6e2f8/download) | 1 |
 | Chronic Kidney Disease in HIV | 2014 | Current | [DOI](https://doi.org/10.1093/cid/ciu617) | [PDF](https://academic.oup.com/cid/article-pdf/59/9/e96/34135364/ciu617.pdf) | — |
