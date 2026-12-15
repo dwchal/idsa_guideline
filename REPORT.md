@@ -1,14 +1,14 @@
 # IDSA Practice Guidelines Report
 
-_Last updated: 2026-12-14 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
+_Last updated: 2026-12-15 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
 
 ---
 
 ## Summary Statistics
 
 **Total guidelines tracked:** 114  
-**Total PDFs downloaded:** 219  
-**Previous run:** 2026-12-13T11:04:09.989750+00:00  
+**Total PDFs downloaded:** 222  
+**Previous run:** 2026-12-14T11:04:11.184823+00:00  
 
 ### Guidelines Published per Year
 
@@ -51,7 +51,8 @@ _Last updated: 2026-12-14 11:04 UTC — auto-generated daily by [scraper.py](scr
 
 ## Recent Changes
 
-_No changes since last run._
+### Updated (new PDFs downloaded)
+- **Seasonal RTI Vaccinations** — 3 new PDF(s)
 
 
 **Open-access full text available:** 75 of 114  
@@ -75,7 +76,7 @@ _No changes since last run._
 | Maternal Immunizations | 2026 | Current, Endorsed | — | — | — |
 | Personalized Bacteriophage Therapy | 2026 | Endorsed | [DOI](https://doi.org/10.1038/s41591-026-04654-6) | [PDF](https://www.nature.com/articles/s41591-026-04654-6.pdf) | 1 |
 | Prevention of Invasive Aspergillosis | 2026 | Current, Endorsed | — | — | 2 |
-| Seasonal RTI Vaccinations | 2026 | Unknown | — | — | 14 |
+| Seasonal RTI Vaccinations | 2026 | Unknown | — | — | 17 |
 | Staphylococcus aureus Bacteremia | 2026 | Unknown | — | — | 17 |
 | Surviving Sepsis Campaign Adult Guidelines 2026 | 2026 | Current, Endorsed | — | — | — |
 | Surviving Sepsis Campaign Children Guidelines 2026 | 2026 | Current, Endorsed | — | — | — |
