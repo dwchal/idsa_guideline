@@ -1,6 +1,6 @@
 # IDSA Practice Guidelines Report
 
-_Last updated: 2026-12-17 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
+_Last updated: 2026-12-18 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
 
 ---
 
@@ -8,7 +8,7 @@ _Last updated: 2026-12-17 11:04 UTC — auto-generated daily by [scraper.py](scr
 
 **Total guidelines tracked:** 114  
 **Total PDFs downloaded:** 222  
-**Previous run:** 2026-12-16T11:04:11.285584+00:00  
+**Previous run:** 2026-12-17T11:04:12.352561+00:00  
 
 ### Guidelines Published per Year
 
@@ -140,7 +140,7 @@ _No changes since last run._
 | Hospital-Acquired and Ventilator-Associated Pneumonia | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw353) | [PDF](https://academic.oup.com/cid/article-pdf/63/5/e61/28679213/ciw353.pdf) | — |
 | Implementing an ASP | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw118) | — | 1 |
 | Leishmaniasis | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw670) | [PDF](https://academic.oup.com/cid/article-pdf/63/12/e202/21383118/ciw670.pdf) | — |
-| Treatment of Drug-Susceptible TB | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw376) | [PDF](https://iris.uniss.it/bitstream/11388/174490/2/Nahid.pdf) | 1 |
+| Treatment of Drug-Susceptible TB | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw376) | [PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC6590850/pdf/ciw376.pdf) | 1 |
 | Candidiasis | 2015 | Current | [DOI](https://doi.org/10.1093/cid/civ933) | [PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/pdf/civ933.pdf) | — |
 | Endocarditis Management | 2015 | Endorsed | — | — | — |
 | Vertebral Osteomyelitis | 2015 | Current | [DOI](https://doi.org/10.1093/cid/civ482) | [PDF](https://scholarworks.aub.edu.lb/bitstreams/9fc488c6-5416-46c1-9514-5ee9b6b6e2f8/download) | 1 |
