@@ -1,6 +1,6 @@
 # IDSA Practice Guidelines Report
 
-_Last updated: 2026-12-19 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
+_Last updated: 2026-12-20 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
 
 ---
 
@@ -8,7 +8,7 @@ _Last updated: 2026-12-19 11:04 UTC — auto-generated daily by [scraper.py](scr
 
 **Total guidelines tracked:** 114  
 **Total PDFs downloaded:** 222  
-**Previous run:** 2026-12-18T11:04:14.106796+00:00  
+**Previous run:** 2026-12-19T11:04:10.791899+00:00  
 
 ### Guidelines Published per Year
 
@@ -138,7 +138,7 @@ _No changes since last run._
 | Coccidioidomycosis | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw360) | [PDF](https://academic.oup.com/cid/article-pdf/63/6/e112/13132812/ciw360.pdf) | 1 |
 | Diagnosis of Tuberculosis in Adults and Children | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw694) | [PDF](https://academic.oup.com/cid/article-pdf/64/2/e1/13803345/ciw694.pdf) | — |
 | Hospital-Acquired and Ventilator-Associated Pneumonia | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw353) | [PDF](https://academic.oup.com/cid/article-pdf/63/5/e61/28679213/ciw353.pdf) | — |
-| Implementing an ASP | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw118) | — | 1 |
+| Implementing an ASP | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw118) | [PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC5006285/pdf/ciw118.pdf) | 1 |
 | Leishmaniasis | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw670) | [PDF](https://academic.oup.com/cid/article-pdf/63/12/e202/21383118/ciw670.pdf) | — |
 | Treatment of Drug-Susceptible TB | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw376) | [PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC6590850/pdf/ciw376.pdf) | 1 |
 | Candidiasis | 2015 | Current | [DOI](https://doi.org/10.1093/cid/civ933) | [PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/pdf/civ933.pdf) | — |
