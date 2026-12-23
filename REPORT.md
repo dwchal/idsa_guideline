@@ -1,20 +1,20 @@
 # IDSA Practice Guidelines Report
 
-_Last updated: 2026-12-22 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
+_Last updated: 2026-12-23 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
 
 ---
 
 ## Summary Statistics
 
 **Total guidelines tracked:** 114  
-**Total PDFs downloaded:** 222  
-**Previous run:** 2026-12-21T11:04:12.947584+00:00  
+**Total PDFs downloaded:** 226  
+**Previous run:** 2026-12-22T11:04:11.365426+00:00  
 
 ### Guidelines Published per Year
 
 | Year | Count |
 |------|-------|
-| 2026 | 17 |
+| 2026 | 18 |
 | 2025 | 6 |
 | 2024 | 9 |
 | 2023 | 7 |
@@ -31,7 +31,7 @@ _Last updated: 2026-12-22 11:04 UTC — auto-generated daily by [scraper.py](scr
 | 2012 | 3 |
 | 2011 | 5 |
 | 2010 | 3 |
-| 2009 | 6 |
+| 2009 | 5 |
 | 2008 | 2 |
 | 2007 | 5 |
 | 2006 | 1 |
@@ -42,16 +42,17 @@ _Last updated: 2026-12-22 11:04 UTC — auto-generated daily by [scraper.py](scr
 ### Status Breakdown
 
 - **Current:** 52
-- **Archived:** 27
+- **Archived:** 26
 - **Endorsed:** 41
-- **In Development:** 4
+- **In Development:** 3
 - **Unknown:** 5
 
 ---
 
 ## Recent Changes
 
-_No changes since last run._
+### Updated (new PDFs downloaded)
+- **Immunomodulators** — 4 new PDF(s)
 
 
 **Open-access full text available:** 75 of 114  
@@ -70,6 +71,7 @@ _No changes since last run._
 | Childhood and Adolescent Immunization Schedule: United States 2026 Policy Statement | 2026 | Endorsed | [DOI](https://doi.org/10.1542/peds.2025-075754) | [PDF](https://publications.aap.org/pediatrics/article-pdf/doi/10.1542/peds.2025-075754/1908868/peds_2025075754.pdf) | — |
 | Community-Acquired Pneumonia in Infants and Children | 2026 | Current, Endorsed | — | — | 10 |
 | Histoplasmosis | 2026 | Unknown | — | — | 4 |
+| Immunomodulators | 2026 | Current, Endorsed | — | — | 4 |
 | Infection Prevention and Control of Candida auris in Pediatric Settings | 2026 | Current, Endorsed | [DOI](https://doi.org/10.1017/ash.2026.10419) | [PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D1012137F51BF268BC89FE5DBCC1DA8A/S2732494X26104197a.pdf/div-class-title-infection-prevention-and-control-of-em-class-italic-candida-auris-em-in-pediatric-settings-div.pdf) | 1 |
 | Knowledge and Skills Required for Antimicrobial Stewardship Leaders | 2026 | Current, Endorsed | [DOI](https://doi.org/10.1017/ash.2026.10344) | [PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3B710B07D042BDF0A2B3D2090E1B9665/S2732494X26103441a.pdf/div-class-title-guidance-for-the-knowledge-and-skills-required-for-antimicrobial-stewardship-leaders-an-update-from-the-society-for-healthcare-epidemiology-of-america-infectious-diseases-society-of-america-pediatric-infectious-diseases-society-and-the-society-of-infectious-diseases-pharmacists-div.pdf) | 1 |
 | Maternal Immunizations | 2026 | Current, Endorsed | — | — | — |
@@ -163,7 +165,6 @@ _No changes since last run._
 | Hepatitis B | 2009 | Archived | — | — | 1 |
 | IV Catheter | 2009 | Archived | [DOI](https://doi.org/10.1086/599376) | [PDF](https://academic.oup.com/cid/article-pdf/49/1/1/34127570/49-1-1.pdf) | 1 |
 | Immunization of Infants, Children, Adolescents, and Adults | 2009 | Archived | [DOI](https://doi.org/10.1086/605430) | [PDF](https://academic.oup.com/cid/article-pdf/49/6/817/34127960/49-6-817.pdf) | — |
-| Immunomodulators | 2009 | Archived, In Development, Current, Endorsed | — | — | — |
 | Opportunistic Infections Among Hematopoietic Stem Cell Transplant Recipients | 2009 | Endorsed | [DOI](https://doi.org/10.1016/S1083-8791(00)70002-4) | [PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC7129667/pdf/) | — |
 | Blastomycosis | 2008 | Archived | [DOI](https://doi.org/10.1086/588300) | — | — |
 | Encephalitis | 2008 | Archived | [DOI](https://doi.org/10.1086/589747) | [PDF](https://academic.oup.com/cid/article-pdf/47/3/303/13141982/47-3-303.pdf) | — |
