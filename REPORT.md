@@ -1,14 +1,14 @@
 # IDSA Practice Guidelines Report
 
-_Last updated: 2026-12-23 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
+_Last updated: 2026-12-24 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
 
 ---
 
 ## Summary Statistics
 
 **Total guidelines tracked:** 114  
-**Total PDFs downloaded:** 226  
-**Previous run:** 2026-12-22T11:04:11.365426+00:00  
+**Total PDFs downloaded:** 227  
+**Previous run:** 2026-12-23T11:04:17.058677+00:00  
 
 ### Guidelines Published per Year
 
@@ -52,7 +52,7 @@ _Last updated: 2026-12-23 11:04 UTC — auto-generated daily by [scraper.py](scr
 ## Recent Changes
 
 ### Updated (new PDFs downloaded)
-- **Immunomodulators** — 4 new PDF(s)
+- **Immunomodulators** — 1 new PDF(s)
 
 
 **Open-access full text available:** 75 of 114  
@@ -71,7 +71,7 @@ _Last updated: 2026-12-23 11:04 UTC — auto-generated daily by [scraper.py](scr
 | Childhood and Adolescent Immunization Schedule: United States 2026 Policy Statement | 2026 | Endorsed | [DOI](https://doi.org/10.1542/peds.2025-075754) | [PDF](https://publications.aap.org/pediatrics/article-pdf/doi/10.1542/peds.2025-075754/1908868/peds_2025075754.pdf) | — |
 | Community-Acquired Pneumonia in Infants and Children | 2026 | Current, Endorsed | — | — | 10 |
 | Histoplasmosis | 2026 | Unknown | — | — | 4 |
-| Immunomodulators | 2026 | Current, Endorsed | — | — | 4 |
+| Immunomodulators | 2026 | Current, Endorsed | — | — | 5 |
 | Infection Prevention and Control of Candida auris in Pediatric Settings | 2026 | Current, Endorsed | [DOI](https://doi.org/10.1017/ash.2026.10419) | [PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D1012137F51BF268BC89FE5DBCC1DA8A/S2732494X26104197a.pdf/div-class-title-infection-prevention-and-control-of-em-class-italic-candida-auris-em-in-pediatric-settings-div.pdf) | 1 |
 | Knowledge and Skills Required for Antimicrobial Stewardship Leaders | 2026 | Current, Endorsed | [DOI](https://doi.org/10.1017/ash.2026.10344) | [PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3B710B07D042BDF0A2B3D2090E1B9665/S2732494X26103441a.pdf/div-class-title-guidance-for-the-knowledge-and-skills-required-for-antimicrobial-stewardship-leaders-an-update-from-the-society-for-healthcare-epidemiology-of-america-infectious-diseases-society-of-america-pediatric-infectious-diseases-society-and-the-society-of-infectious-diseases-pharmacists-div.pdf) | 1 |
 | Maternal Immunizations | 2026 | Current, Endorsed | — | — | — |
