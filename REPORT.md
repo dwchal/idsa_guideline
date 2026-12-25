@@ -1,6 +1,6 @@
 # IDSA Practice Guidelines Report
 
-_Last updated: 2026-12-24 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
+_Last updated: 2026-12-25 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
 
 ---
 
@@ -8,7 +8,7 @@ _Last updated: 2026-12-24 11:04 UTC — auto-generated daily by [scraper.py](scr
 
 **Total guidelines tracked:** 114  
 **Total PDFs downloaded:** 227  
-**Previous run:** 2026-12-23T11:04:17.058677+00:00  
+**Previous run:** 2026-12-24T11:04:14.156087+00:00  
 
 ### Guidelines Published per Year
 
@@ -51,8 +51,7 @@ _Last updated: 2026-12-24 11:04 UTC — auto-generated daily by [scraper.py](scr
 
 ## Recent Changes
 
-### Updated (new PDFs downloaded)
-- **Immunomodulators** — 1 new PDF(s)
+_No changes since last run._
 
 
 **Open-access full text available:** 75 of 114  
