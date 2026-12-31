@@ -1,6 +1,6 @@
 # IDSA Practice Guidelines Report
 
-_Last updated: 2026-12-30 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
+_Last updated: 2026-12-31 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
 
 ---
 
@@ -8,7 +8,7 @@ _Last updated: 2026-12-30 11:04 UTC — auto-generated daily by [scraper.py](scr
 
 **Total guidelines tracked:** 114  
 **Total PDFs downloaded:** 227  
-**Previous run:** 2026-12-29T11:04:09.658808+00:00  
+**Previous run:** 2026-12-30T11:04:10.950056+00:00  
 
 ### Guidelines Published per Year
 
@@ -54,7 +54,7 @@ _Last updated: 2026-12-30 11:04 UTC — auto-generated daily by [scraper.py](scr
 _No changes since last run._
 
 
-**Open-access full text available:** 75 of 114  
+**Open-access full text available:** 74 of 114  
 
 ---
 
@@ -135,7 +135,7 @@ _No changes since last run._
 | Healthcare-Associated Ventriculitis and Meningitis | 2017 | Current | [DOI](https://doi.org/10.1093/cid/ciw861) | [PDF](https://academic.oup.com/cid/article-pdf/64/6/e34/29172643/ciw861.pdf) | 2 |
 | Infectious Diarrhea | 2017 | Current | [DOI](https://doi.org/10.1093/cid/cix669) | [PDF](https://academic.oup.com/cid/article-pdf/65/12/e45/24267059/cix669.pdf) | — |
 | Outbreak Response Training Program | 2017 | Endorsed | [DOI](https://doi.org/10.1017/ice.2017.212) | [PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8C035426B3C86E075BBB0AFFAE42F0AC/S0899823X17002124a.pdf/div-class-title-outbreak-response-and-incident-management-shea-guidance-and-resources-for-healthcare-epidemiologists-in-united-states-acute-care-hospitals-div.pdf) | 1 |
-| Aspergillosis | 2016 | Current, In Development | [DOI](https://doi.org/10.1093/cid/ciw326) | [PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC4967602/pdf/ciw326.pdf) | — |
+| Aspergillosis | 2016 | Current, In Development | [DOI](https://doi.org/10.1093/cid/ciw326) | — | — |
 | Coccidioidomycosis | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw360) | [PDF](https://academic.oup.com/cid/article-pdf/63/6/e112/13132812/ciw360.pdf) | 1 |
 | Diagnosis of Tuberculosis in Adults and Children | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw694) | [PDF](https://academic.oup.com/cid/article-pdf/64/2/e1/13803345/ciw694.pdf) | — |
 | Hospital-Acquired and Ventilator-Associated Pneumonia | 2016 | Current | [DOI](https://doi.org/10.1093/cid/ciw353) | [PDF](https://academic.oup.com/cid/article-pdf/63/5/e61/28679213/ciw353.pdf) | — |
