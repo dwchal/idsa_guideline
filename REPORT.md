@@ -1,6 +1,6 @@
 # IDSA Practice Guidelines Report
 
-_Last updated: 2027-01-01 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
+_Last updated: 2027-01-02 11:04 UTC — auto-generated daily by [scraper.py](scraper.py)_
 
 ---
 
@@ -8,7 +8,7 @@ _Last updated: 2027-01-01 11:04 UTC — auto-generated daily by [scraper.py](scr
 
 **Total guidelines tracked:** 114  
 **Total PDFs downloaded:** 227  
-**Previous run:** 2026-12-31T11:04:31.887315+00:00  
+**Previous run:** 2027-01-01T11:04:51.299386+00:00  
 
 ### Guidelines Published per Year
 
@@ -54,7 +54,7 @@ _Last updated: 2027-01-01 11:04 UTC — auto-generated daily by [scraper.py](scr
 _No changes since last run._
 
 
-**Open-access full text available:** 74 of 114  
+**Open-access full text available:** 75 of 114  
 
 ---
 
@@ -107,7 +107,7 @@ _No changes since last run._
 | Stewardship During Public Health Emergencies | 2022 | Endorsed | [DOI](https://doi.org/10.1017/ice.2022.194) | [PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C38220B116C139D007872C85A19968EA/S0899823X22001945a.pdf/div-class-title-shea-statement-on-antibiotic-stewardship-in-hospitals-during-public-health-emergencies-div.pdf) | 1 |
 | Acute Hematogenous Osteomyelitis in Pediatrics | 2021 | Current | [DOI](https://doi.org/10.1093/jpids/piab027) | — | — |
 | COVID-19 Guideline Part 2: Infection Prevention | 2021 | Current | [DOI](https://doi.org/10.1093/cid/ciab953) | [PDF](https://pmc.ncbi.nlm.nih.gov/articles/PMC8767890/pdf/ciab953.pdf) | 2 |
-| Clostridioides difficile 2021 Focused Update | 2021 | Current | [DOI](https://doi.org/10.1093/cid/ciab549) | — | — |
+| Clostridioides difficile 2021 Focused Update | 2021 | Current | [DOI](https://doi.org/10.1093/cid/ciab549) | [PDF](https://academic.oup.com/cid/article-pdf/73/5/e1029/40326165/ciab549.pdf) | — |
 | Surviving Sepsis Campaign Adult Guidelines 2021 | 2021 | Archived, Endorsed | [DOI](https://doi.org/10.1007/s00134-021-06506-y) | [PDF](https://link.springer.com/content/pdf/10.1007/s00134-021-06506-y.pdf) | 1 |
 | Suspected Sepsis Report | 2021 | Endorsed | [DOI](https://doi.org/10.1016/j.annemergmed.2021.02.006) | [PDF](https://www.annemergmed.com/article/S0196064421001177/pdf) | — |
 | Babesiosis | 2020 | Current | [DOI](https://doi.org/10.1093/cid/ciab275) | [PDF](https://academic.oup.com/cid/article-pdf/73/1/172/38846991/ciab275.pdf) | — |
